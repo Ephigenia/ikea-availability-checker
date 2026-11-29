@@ -60,6 +60,15 @@ Perfect for:
 
 ### 📦 Installation Options
 
+#### Homebrew
+Install the CLI with [Homebrew](https://formulae.brew.sh/formula/ikea-availability-checker#default):
+
+```bash
+brew install ikea-availability-checker
+```
+
+After installation, run `ikea-availability --help` to get started.
+
 #### Global Installation
 Install once, use anywhere on your system:
 
