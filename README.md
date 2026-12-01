@@ -668,6 +668,7 @@ FORCE_COLOR=0 npx ikea-availability-checker stores de
 - **API of the Day:** [Checking IKEA Availability and Warehouse Locations](https://medium.com/@JoshuaAJung/api-of-the-day-ikea-availability-checks-8678794a9b52) by Joshua Jung
 - **Community:** [IKEA Reddit](https://www.reddit.com/r/IKEA/) - Discussion and tips
 - **API Documentation:** [IKEA Mobile API description](https://del.dog/ikeamobileapi.md) - Technical reference
+- **IKEA API profile:** [API Evangelist's IKEA profile](https://github.com/api-evangelist/ikea) - Independent, unofficial catalog of IKEA APIs, including availability.
 
 ### 📦 Related Packages
 
