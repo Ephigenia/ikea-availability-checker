@@ -22,7 +22,8 @@ Perfect for:
 
 1. **🌐 Try it online instantly:** Jump to the [Try It Online](#try-it-online) section and run interactive examples directly in your browser - no installation required!
 2. **💻 GitHub Codespaces:** Click the "Code" button above and select "Codespaces" for a full cloud development environment
-3. **📁 Run examples locally:** Follow the [Examples](#-examples) section for local setup and execution
+3. **🍺 Install with Homebrew:** Run `brew install ikea-availability-checker` to install the CLI locally
+4. **📁 Run examples locally:** Follow the [Examples](#-examples) section for local setup and execution
 
 > 💡 **New to the project?** Start with the online examples to see what's possible, then move to local development for advanced usage.
 
