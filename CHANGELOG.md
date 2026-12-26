@@ -17,6 +17,15 @@
 
 * **stores:** adds the ability to list all stores ([83a1a41](https://github.com/Ephigenia/ikea-availability-checker/commit/83a1a41d08af42c387cfa65e67ccdb8668345b57))
 
+## [2.2.2](https://github.com/Ephigenia/ikea-availability-checker/compare/v2.2.1...v2.2.2) (2026-12-26)
+
+
+### Bug Fixes
+
+* **deps:** bump axios from 1.20.0 to 1.21.0 ([#747](https://github.com/Ephigenia/ikea-availability-checker/issues/747)) ([0c0bb28](https://github.com/Ephigenia/ikea-availability-checker/commit/0c0bb28f483694fe23b702db482d72a8af993cb5))
+* **deps:** bump commander from 14.0.2 to 15.1.0 ([#746](https://github.com/Ephigenia/ikea-availability-checker/issues/746)) ([c9ccab7](https://github.com/Ephigenia/ikea-availability-checker/commit/c9ccab7220893af2681a7c98815c750376012d9b))
+* **deps:** bump the security group across 1 directory with 2 updates ([#755](https://github.com/Ephigenia/ikea-availability-checker/issues/755)) ([f256e0f](https://github.com/Ephigenia/ikea-availability-checker/commit/f256e0f76e12f22cc6bcbff56c1def577a42b257))
+
 ## [2.2.1](https://github.com/Ephigenia/ikea-availability-checker/compare/v2.2.0...v2.2.1) (2026-11-15)
 
 
